@@ -15,8 +15,17 @@ function EditEmployee() {
     // Load employee data
     useEffect(() => {
 
-        fetch(`http://localhost:5000/employees/${id}`)
-            .then((res) => res.json())
+        fetch(`http://localhost:5000/employees/${id}`, {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
+            },
+        })
+            .then((res) => {
+                if (!res.ok) {
+                    throw new Error("Failed to fetch employee");
+                }
+                return res.json();
+            })
             .then((data) => setEmployee(data))
             .catch((err) => console.error(err));
 
@@ -38,6 +47,7 @@ function EditEmployee() {
                 method: "PUT",
                 headers: {
                     "Content-Type": "application/json",
+                    Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
                 },
                 body: JSON.stringify(employee),
             }

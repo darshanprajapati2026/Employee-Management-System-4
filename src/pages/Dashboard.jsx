@@ -14,8 +14,17 @@ function Dashboard() {
     const [departmentCounts, setDepartmentCounts] = useState({});
 
     useEffect(() => {
-        fetch("http://localhost:5000/employees")
-            .then((res) => res.json())
+        fetch("http://localhost:5000/employees", {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
+            },
+        })
+            .then((res) => {
+                if (!res.ok) {
+                    throw new Error("Failed to fetch employees");
+                }
+                return res.json();
+            })
             .then((employees) => {
                 setEmployeeCount(employees.length);
 

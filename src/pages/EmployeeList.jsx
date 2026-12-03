@@ -13,8 +13,17 @@ function EmployeeList() {
     const [currentPage, setCurrentPage] = useState(1);
     const [employeesPerPage, setEmployeesPerPage] = useState(5);
     useEffect(() => {
-        fetch("http://localhost:5000/employees")
-            .then((res) => res.json())
+        fetch("http://localhost:5000/employees", {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
+            },
+        })
+            .then((res) => {
+                if (!res.ok) {
+                    throw new Error("Failed to fetch employees");
+                }
+                return res.json();
+            })
             .then((data) => setEmployees(data))
             .catch((err) => console.error(err));
 
@@ -33,6 +42,9 @@ function EmployeeList() {
                 `http://localhost:5000/employees/${id}`,
                 {
                     method: "DELETE",
+                    headers: {
+                        Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
+                    },
                 }
             );
 
