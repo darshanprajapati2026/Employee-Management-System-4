@@ -47,7 +47,7 @@ function AddEmployee() {
         setLoading(true);
 
         try {
-            const response = await fetch("http://192.168.1.9:5000/employees", {
+            const response = await fetch("http://localhost:5000/employees", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",

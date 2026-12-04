@@ -17,7 +17,7 @@ function Dashboard() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch("http://192.168.1.9:5000/employees", {
+        fetch("http://localhost:5000/employees", {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
             },

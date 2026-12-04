@@ -32,7 +32,7 @@ function EditEmployee() {
 
     // Load employee data
     useEffect(() => {
-        fetch(`http://192.168.1.9:5000/employees/${id}`, {
+        fetch(`http://localhost:5000/employees/${id}`, {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
             },
