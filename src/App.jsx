@@ -8,6 +8,7 @@ import AddEmployee from "./pages/AddEmployee";
 import EditEmployee from "./pages/EditEmployee";
 import Login from "./pages/Login";
 import ProtectedRoute from "./components/ProtectedRoute";
+import AdminProfile from "./pages/AdminProfile";
 
 function App() {
   useEffect(() => {
@@ -29,6 +30,7 @@ function App() {
           <Route path="/employees" element={<EmployeeList />} />
           <Route path="/add" element={<AddEmployee />} />
           <Route path="/edit/:id" element={<EditEmployee />} />
+          <Route path="/profile" element={<AdminProfile />} />
         </Route>
       </Routes>
     </BrowserRouter>
