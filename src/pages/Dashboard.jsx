@@ -10,6 +10,7 @@ import {
 } from "recharts";
 
 import { useEffect, useState } from "react";
+import API_URL from "../api";
 
 function Dashboard() {
     const [employeeCount, setEmployeeCount] = useState(0);
@@ -17,7 +18,7 @@ function Dashboard() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch("http://localhost:5000/employees", {
+        fetch(`${API_URL}/employees`, {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
             },

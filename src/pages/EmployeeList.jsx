@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import API_URL from "../api";
 
 function EmployeeList() {
     const [employees, setEmployees] = useState([]);
@@ -35,7 +36,7 @@ function EmployeeList() {
 
     // Fetch employees
     useEffect(() => {
-        fetch("http://localhost:5000/employees", {
+        fetch(`${API_URL}/employees`, {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
             },
@@ -61,7 +62,7 @@ function EmployeeList() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/employees/${id}`,
+                `${API_URL}/employees/${id}`,
                 {
                     method: "DELETE",
                     headers: {

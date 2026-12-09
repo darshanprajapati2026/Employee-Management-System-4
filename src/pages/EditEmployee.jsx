@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import API_URL from "../api";
 
 function EditEmployee() {
     const { id } = useParams();
@@ -32,7 +32,7 @@ function EditEmployee() {
 
     // Load employee data
     useEffect(() => {
-        fetch(`http://localhost:5000/employees/${id}`, {
+        fetch(`${API_URL}/employees/${id}`, {
             headers: {
                 Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
             },
@@ -68,19 +68,17 @@ function EditEmployee() {
         setSaving(true);
 
         try {
-            const response = await fetch(
-                `http://localhost:5000/employees/${id}`,
-                {
-                    method: "PUT",
-                    headers: {
-                        "Content-Type": "application/json",
-                        Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
-                    },
-                    body: JSON.stringify({
-                        ...employee,
-                        salary: Number(employee.salary),
-                    }),
-                }
+            const response = awaitfetch(`${API_URL}/employees/${id}`, {
+                method: "PUT",
+                headers: {
+                    "Content-Type": "application/json",
+                    Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
+                },
+                body: JSON.stringify({
+                    ...employee,
+                    salary: Number(employee.salary),
+                }),
+            }
             );
 
             const data = await response.json();
