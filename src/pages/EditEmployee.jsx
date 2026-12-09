@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import { useParams, useNavigate } from "react-router-dom";
 import API_URL from "../api";
 
 function EditEmployee() {
@@ -68,7 +69,7 @@ function EditEmployee() {
         setSaving(true);
 
         try {
-            const response = awaitfetch(`${API_URL}/employees/${id}`, {
+            const response = await fetch(`${API_URL}/employees/${id}`, {
                 method: "PUT",
                 headers: {
                     "Content-Type": "application/json",
