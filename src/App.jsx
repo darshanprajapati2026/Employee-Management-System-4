@@ -1,18 +1,17 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useEffect } from "react";
-
 import Dashboard from "./pages/Dashboard";
 import EmployeeList from "./pages/EmployeeList";
 import AddEmployee from "./pages/AddEmployee";
 import EditEmployee from "./pages/EditEmployee";
-import Login from "./pages/Login";
+import Login from "./pages/login";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AdminProfile from "./pages/AdminProfile";
+import API_URL from "./api";
 
 function App() {
   useEffect(() => {
-    fetch("http://localhost:5000/")
+    fetch(`${API_URL}/`)
       .then((res) => res.text())
       .then((data) => console.log(data))
       .catch((err) => console.error(err));
