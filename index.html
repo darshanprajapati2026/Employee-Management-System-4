@@ -1,16 +1,220 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>employee-management-system</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krushil | Website Development Services</title>
+    <meta name="description"
+        content="Affordable, responsive websites for clinics, coaching classes and small businesses.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
+
+    <header class="header">
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="Krushil Web Services">
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <a href="admin/admin-login.html">Admin Login</a>
+        </nav>
+
+        <!-- Profile Icon -->
+        <div class="profile-container">
+
+            <button class="profile-btn" id="profile-btn" type="button">
+                <i class="fas fa-user-circle"></i>
+            </button>
+
+            <div id="profile-menu" class="profile-menu" hidden>
+                <p id="profile-user-name">Welcome!</p>
+                <button id="logout-btn" type="button">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+
+        </div>
+        <!-- Search Box -->
+        <form class="navbar-search" id="navbar-search">
+            <input type="search" id="search-input" placeholder="Search here...">
+            <button type="submit">🔍</button>
+        </form>
+        <!-- Dark / Light Theme Button -->
+        <button id="theme-toggle" class="theme-toggle" type="button">
+            🌙
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <p class="eyebrow">WEBSITE DEVELOPMENT SERVICES</p>
+            <h1>We Build Websites for Your Business</h1>
+            <p>
+                Modern, mobile-friendly websites for clinics,
+                coaching classes and small businesses.
+            </p>
+            <a href="#projects" class="btn">View Demo Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </section>
+
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am starting my website development service
+                using HTML, CSS and JavaScript. I create simple,
+                responsive websites to help businesses present
+                their services online.
+            </p>
+        </section>
+
+        <section id="services" class="section light">
+            <h2>My Services</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Business Websites</h3>
+                    <p>Professional websites for small businesses.</p>
+                </article>
+                <article class="card">
+                    <h3>Clinic Websites</h3>
+                    <p>Clinic information, services and enquiry forms.</p>
+                </article>
+                <article class="card">
+                    <h3>Coaching Websites</h3>
+                    <p>Courses, fees, results and admission enquiries.</p>
+                </article>
+                <article class="card">
+                    <h3>Responsive Design</h3>
+                    <p>Websites designed for mobile, tablet and desktop.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>My Demo Projects</h2>
+            <p>Explore examples of the websites I am building.</p>
+
+            <div class="cards">
+                <article class="card project">
+                    <h3>Krushil Children Hospital</h3>
+                    <p>A sample medical clinic website.</p>
+                    <a class="btn" href="https://darshanprajapati2026.github.io/Krushil-Children-Hospital/"
+                        target="_blank" rel="noopener">
+                        Demo Website
+                    </a>
+                </article>
+
+                <article class="card project">
+                    <h3>Krushil Coaching Classes</h3>
+                    <p>A sample website for a coaching institute.</p>
+                    <a class="btn" href="https://darshanprajapati2026.github.io/Krushil-Coaching-Class/" target="_blank"
+                        rel="noopener">
+                        Demo Website
+                    </a>
+                </article>
+            </div>
+            <div class="cards">
+                <article class="card project ems-card">
+                    <h3>Employee Management System</h3>
+                    <p>A full-stack web application for employee
+                        information management with secure admin login.</p>
+                    <a class="btn" href="https://ems.krushilwebservices.in/" target="_blank" rel="noopener">
+                        Demo Website
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section light">
+            <h2>Contact Me</h2>
+            <p>Need a website for your business? Let's discuss your requirements.</p>
+            <p>Email: <a href="mailto:YOUR_EMAIL@example.com">darshan2210.prajapati@gmail.com</a></p>
+            <p>Phone: +91 8980116772</p>
+            <a class="btn" href="https://wa.me/91YOURNUMBER" target="_blank" rel="noopener">
+                Contact on WhatsApp
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Krushil Website Development Services.</p>
+        <p>Designed with HTML, CSS and JavaScript.</p>
+    </footer>
+    <!-- Login/Register Popup -->
+    <div class="auth-overlay" id="auth-overlay">
+
+        <div class="auth-modal">
+
+            <button class="close-auth" id="close-auth">&times;</button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="login-tab">
+                    Login
+                </button>
+
+                <button class="auth-tab" id="register-tab">
+                    Register
+                </button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form">
+
+                <h2>Welcome Back!</h2>
+                <p>Login to your account</p>
+
+                <input type="email" id="login-email" placeholder="Email Address" required>
+
+                <input type="password" id="login-password" placeholder="Password" required>
+
+                <button type="submit" id="login-submit">
+                    Login
+                </button>
+
+                <p id="login-message"></p>
+
+                <p>
+                    Don't have an account?
+                    <a href="#" id="show-register">Register</a>
+                </p>
+
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form hidden">
+
+                <h2>Create Account</h2>
+                <p>Register with Krushil Web Services</p>
+
+                <input type="text" id="register-name" placeholder="Full Name" required>
+
+                <input type="email" id="register-email" placeholder="Email Address" required>
+
+                <input type="password" id="register-password" placeholder="Create Password" minlength="8" required>
+
+                <input type="password" id="confirm-password" placeholder="Confirm Password" minlength="8" required>
+
+                <button type="submit">Register</button>
+
+                <p id="register-message"></p>
+
+                <p>
+                    Already have an account?
+                    <a href="#" id="show-login">Login</a>
+                </p>
+
+            </form>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 
 </html>
