@@ -126,19 +126,23 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 Use your own secure credentials. Never upload `.env` files or passwords to GitHub.
+ 
  5. Run Backend
 ```bash
 npm run server
 ```
+ 
  6. Run Frontend
 Open another terminal:
 ```bash
 npm run dev
 ```
+ 
  7. Open Application
 ```text
 http://localhost:5173/
 ```
+ 
  🧪 API Testing
 Backend APIs can be tested using Postman.
 Main functionalities tested:
