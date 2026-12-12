@@ -1,39 +1,51 @@
 React + Vite
+
 Employee Management System – Full-Stack Web Application
+
 A full-stack Employee Management System developed using React.js, Node.js, Express.js and MongoDB.
 This application helps administrators efficiently manage employee records through a secure and user-friendly dashboard.
+
 🌐 Live Demo
+
 Frontend:https://ems.krushilwebservices.in/
+
 Backend API:** https://employee-management-system-4.onrender.com
+
 🚀 Features
+
 🔐 Admin Authentication
 - Admin login and logout
 - JWT-based authentication
 - Protected dashboard routes
 - Secure API access
 - Admin profile management
+
 👥 Employee Management
 - Add new employees
 - View employee records
 - Update employee information
 - Delete employee records
 - Automatic employee ID generation
+
 🔍 Employee List Management
 - Search employees by name and email
 - Filter employees by department
 - Sort employee records
 - Pagination
 - Select records per page
+
  📊 Dashboard
 - Employee statistics
 - Department-wise employee distribution
 - Interactive charts
 - Automatic dashboard data updates
+
 🔌 Backend REST API
 - Employee CRUD APIs
 - Admin authentication APIs
 - MongoDB database integration
 - JWT authorization middleware
+
  🛠️ Technologies Used
  Frontend
 - React.js
@@ -58,7 +70,8 @@ Backend API:** https://employee-management-system-4.onrender.com
 - GitHub
 - Render
 - Netlify
- 📂 Project Structure
+
+📂 Project Structure
 
 ```text
 Employee-Management-System-4/
@@ -89,6 +102,7 @@ Employee-Management-System-4/
 ├── vite.config.js
 └── README.md
 ```
+
  ⚙️ Installation & Setup
  1. Clone Repository
 
@@ -137,7 +151,8 @@ Main functionalities tested:
 - Admin Profile
 - Protected Routes
 - Logout
- 👨‍💻 Developer
+
+👨‍💻 Developer
 
 **Darshan Prajapati**
 Junior Full-Stack Developer
