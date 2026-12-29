@@ -44,7 +44,7 @@ The Employee Management System is designed to simplify employee record managemen
 ![Add or Edit Employee](screenshots/add-employee-page.png)
 
 ### Admin Profile
-![Admin Profile](screenshots/admin-profile.png)
+![Admin Profile](screenshots/admin-profile-page.png)
 
 ## Technology Stack
 
