@@ -38,7 +38,7 @@ The Employee Management System is designed to simplify employee record managemen
 ![Admin Dashboard](screenshots/dashboard-page(b).png)
 
 ### Employee List
-![Employee List](screenshots/employee-list.png)
+![Employee List](screenshots/employee-list-page.png)
 
 ### Add / Edit Employee
 ![Add or Edit Employee](screenshots/add-employee.png)
