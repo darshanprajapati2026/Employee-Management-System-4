@@ -29,7 +29,7 @@ The Employee Management System is designed to simplify employee record managemen
 > Add your project screenshots to the `screenshots/` folder in this repository. Keep the filenames below or update the paths to match your actual image filenames.
 
 ### Admin Login
-![Admin Login](screenshots/login-page.png)
+![Admin Login](screenshots/home-page.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
